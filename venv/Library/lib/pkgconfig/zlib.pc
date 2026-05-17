@@ -1,0 +1,13 @@
+prefix=D:/Employee_Churn_Predictor/venv/Library
+exec_prefix=D:/Employee_Churn_Predictor/venv/Library
+libdir=D:/Employee_Churn_Predictor/venv/Library/lib
+sharedlibdir=D:/Employee_Churn_Predictor/venv/Library/lib
+includedir=D:/Employee_Churn_Predictor/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

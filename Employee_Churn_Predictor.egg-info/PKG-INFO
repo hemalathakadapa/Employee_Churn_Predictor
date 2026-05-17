@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Name: Employee_Churn_Predictor
+Version: 0.0.1
+Author: Hemalatha
+Author-email: hemalatha85k@gmail.com
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: seaborn
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: streamlit
